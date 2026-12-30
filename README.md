@@ -53,5 +53,5 @@ omarchy plymouth set by theme vantablack-oled
 | **Lighter Background** | `#1a1a1a` |
 | **Foreground** | `#ffffff` |
 | **Accent** | `#e8e8e8` |
-| **Muted** | `#7a7a7a` |
-| **Selection** | `#1a1a1a` |
+| **Muted** | `#a8a8a8` |
+| **Selection** | `#555555` |
